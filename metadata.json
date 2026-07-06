@@ -1,0 +1,6 @@
+{
+  "name": "Saffron Royal Indian Cuisine",
+  "description": "A premium royal Indian dining website featuring exquisite menus, custom table reservations, and elegant upcoming cultural events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
