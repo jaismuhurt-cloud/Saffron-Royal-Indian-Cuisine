@@ -163,18 +163,12 @@ Open `index.html` in your browser.
 For the best experience, use **VS Code** with the **Live Server** extension.
 
 ---
-
 ## 🌐 Live Demo
-
-> Add your deployed website link here.
-
-Example:
-
-```
-https://your-project.netlify.app
-```
-
----
+<p align="center">
+  <a href="https://saffron-royal-indian-cuisine.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge">
+  </a>
+</p>
 
 ## 📱 Responsive Design
 
